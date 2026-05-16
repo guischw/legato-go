@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git commit *)",
+      "Bash(rm .git/config.lock && git init && git add . && git commit -m \"Initial commit\")"
+    ]
+  }
+}
